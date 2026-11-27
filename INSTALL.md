@@ -26,3 +26,15 @@ Check: `.venv/bin/python -c "import sys; print(sys.prefix)"` prints a path endin
 
 `requirements.txt` lists what this repository's own code imports, with the version tested in the root environment (`ValaQuenta/.venv`, which holds every
 package any engine needs). If an import is reported missing, install it in `ValaQuenta/.venv` first (`ValaQuenta/tools/vq_venv_sync.py`), then here.
+
+<!-- system-software:begin -->
+## System software (not Python)
+
+Programs this repository's own files call, found by scanning its source (`ValaQuenta/tools/repo_venv.py`). Install them with the system package manager; they are not pip packages.
+
+| software | command | here | install |
+|---|---|---|---|
+| Blender (renders, headless `blender -b -P`) | `blender` | installed | `sudo apt install blender` |
+| a C compiler (gcc, make) for the C code | `gcc` | installed | `sudo apt install build-essential` |
+| curl | `curl` | installed | `sudo apt install curl` |
+<!-- system-software:end -->
