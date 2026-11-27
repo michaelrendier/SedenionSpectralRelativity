@@ -1,0 +1,4 @@
+# SedenionSpectralRelativity: what this repository's own code imports (tools/repo_venv.py, root environment versions)
+mpmath>=1.3  # tested 1.3.0
+numpy>=2.5  # tested 2.5.2
+sympy>=1.14  # tested 1.14.0
