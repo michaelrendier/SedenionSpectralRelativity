@@ -91,7 +91,7 @@ layer table above — `{8:8}` is the ZD FAULT row.
 
 Generalized engine: `FactoralDecomposition/engine/emerger.py`.
 Full-Engine-Protocol build: `ValaQuenta/modules/emerger/`.
-Prototype: `TuringStack/the_emerger.py`.
+Prototype: `TuringStack/references/the_emerger.py`.
 
 ## The Recursive Bracketing & Firing-Order Engine
 
