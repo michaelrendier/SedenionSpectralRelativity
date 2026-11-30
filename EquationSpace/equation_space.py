@@ -1,11 +1,11 @@
 """equation_space.py: the sign-space of basis-unit words over the Cayley-Dickson algebra (EquationSpace stub, 2026-11-19).
 A point is (word, bracketing); its value is (sign, index) because a product of basis units is +-e_k with k the XOR of the indices.
-Uses ValaQuenta.modules.emerger.maths.cd_mul (exact Fractions); the 16x16 table is built once from it.
+Uses ValaQuenta.engines.sedenion_algebra.emerger.maths.cd_mul (exact Fractions); the 16x16 table is built once from it.
    ValaQuenta/.venv/bin/python equation_space.py"""
 import sys, os, math, itertools, random
 sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace"))
 from fractions import Fraction as F
-from ValaQuenta.modules.emerger import maths as E
+from ValaQuenta.engines.sedenion_algebra.emerger import maths as E
 
 def _basis(i): v = [F(0)]*16; v[i] = F(1); return v
 TABLE = {}

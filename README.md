@@ -90,7 +90,7 @@ ways. The **firing order** is the dispersion; each bracket is a **band**:
 layer table above — `{8:8}` is the ZD FAULT row.
 
 Generalized engine: `FactoralDecomposition/engine/emerger.py`.
-Full-Engine-Protocol build: `ValaQuenta/modules/emerger/`.
+Full-Engine-Protocol build: `ValaQuenta/engines/sedenion_algebra/emerger/`.
 Prototype: `TuringStack/references/the_emerger.py`.
 
 ## The Recursive Bracketing & Firing-Order Engine
@@ -176,7 +176,7 @@ is built on.
 ## The Prime Gauge Field, in the Sedenion
 
 `prime_gauge_sedenion.py` — how the sedenion describes and is influenced
-by `ValaQuenta/modules/prime_gauge_field/`'s `Γ(s)=(s−1)/(s+1)`. Four
+by `ValaQuenta/engines/operators/prime_gauge_field/`'s `Γ(s)=(s−1)/(s+1)`. Four
 checked results:
 
 1. **Containment** — every `span(e0, e_k)`, `k=1..15`, is a literal,
@@ -300,12 +300,12 @@ output, nothing pasted in unexecuted.
 - `PtolemyHolcus/PtolC/ptol.c`: sedenion Dirichlet projection engine
 - `Ainulindale/wiki/Claude.md`: record of how this was designed
 - `FactoralDecomposition/engine/emerger.py`: the generalized bracketing engine (ascent dual of `lineage.py`)
-- `ValaQuenta/modules/emerger/`: the Full-Engine-Protocol build
-- `ValaQuenta/modules/box_kite/`: the exact PSL(2,7) ZD geometry (G₂ is the blow-up)
+- `ValaQuenta/engines/sedenion_algebra/emerger/`: the Full-Engine-Protocol build
+- `ValaQuenta/engines/sedenion_algebra/box_kite/`: the exact PSL(2,7) ZD geometry (G₂ is the blow-up)
 - `GenerationalLineage/engine/toolsets/hyper_linear.py`: the integer side of
   `hyper_linear_bridge.py` — same recipe (SCALE generator + position
   operator + spectral read), run on `a*b` instead of `L_a`
-- `ValaQuenta/modules/spectral_primes/`: the Full-Engine-Protocol build of
+- `ValaQuenta/engines/riemann_and_primes/spectral_primes/`: the Full-Engine-Protocol build of
   spin/wobble (the `mpmath`-backed version, including the tilt-vs-wobble
   correlation and the Real-Tilt/Axis crossing tests this repo's
   stdlib+numpy-only version does not reproduce)

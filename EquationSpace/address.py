@@ -4,7 +4,7 @@
 import sys, os, itertools, json
 sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace")); sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace/GenerationalLineage"))
 from fractions import Fraction as Fr
-from ValaQuenta.modules.emerger import maths as E
+from ValaQuenta.engines.sedenion_algebra.emerger import maths as E
 from engine.toolsets import units as U
 Q = {"mass (inertia)": (1,0,0,0,0,0,0), "length": (0,1,0,0,0,0,0), "time": (0,0,1,0,0,0,0), "velocity": (0,1,-1,0,0,0,0), "acceleration": (0,1,-2,0,0,0,0),
      "momentum": (1,1,-1,0,0,0,0), "force N = m a": (1,1,-2,0,0,0,0), "energy J": (1,2,-2,0,0,0,0), "power W": (1,2,-3,0,0,0,0), "action J s": (1,2,-1,0,0,0,0),

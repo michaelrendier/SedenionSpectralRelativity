@@ -28,7 +28,7 @@ Input : any text (P1-style prime hash seeds the 16 channels), or --vec "e1+e10".
 Output: a text spectrum + emerger_spectrum.svg  (bands x firing order).
 
 stdlib only.  Exact ZD test via Fraction.  Generalized engine:
-FactoralDecomposition/engine/emerger.py ; ValaQuenta/modules/emerger/.
+FactoralDecomposition/engine/emerger.py ; ValaQuenta/engines/sedenion_algebra/emerger/.
 """
 import sys, os, math
 from fractions import Fraction as F
