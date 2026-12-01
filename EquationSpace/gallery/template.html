@@ -1,10 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Equation Space Gallery</title><link rel="icon" type="image/png" href="%%FAVICON%%"><link rel="shortcut icon" href="favicon.ico">
 <style>
-:root{--bg:#0b0d14;--p:#141826;--p2:#1b2033;--l:#262d44;--t:#e6e9f5;--m:#98a2c3;--acc:#e8b84a;--A:#4aa3ff;--S:#ff9f43;--G:#3ddc97;--F:#8a93b2;--R:#ff5d73}
-@media(prefers-color-scheme:light){:root{--bg:#f3f4f8;--p:#fff;--p2:#eceff7;--l:#cdd2e3;--t:#161a2b;--m:#566086;--acc:#9a6b00}}
+:root{--bg:#f4f6fb;--p:#fff;--p2:#e9ecf5;--l:#d9deee;--t:#1b2033;--m:#5a6483;--acc:#3b5bdb;--A:#2b6cb0;--S:#c2600f;--G:#237a3b;--F:#5a6483;--R:#b42318}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1020;--p:#161b33;--p2:#1b2140;--l:#2a3257;--t:#e6e9f5;--m:#98a2c3;--acc:#8fa6ff;--A:#63a4ee;--S:#f09a4d;--G:#6fd08c;--F:#98a2c3;--R:#ff8f84}}
+:root[data-theme=dark]{--bg:#0d1020;--p:#161b33;--p2:#1b2140;--l:#2a3257;--t:#e6e9f5;--m:#98a2c3;--acc:#8fa6ff;--A:#63a4ee;--S:#f09a4d;--G:#6fd08c;--F:#98a2c3;--R:#ff8f84}
 *{box-sizing:border-box}html,body{height:100%;margin:0}body{background:var(--bg);color:var(--t);font:14px/1.45 system-ui,sans-serif;display:flex;flex-direction:column}
-header{display:flex;align-items:center;gap:14px;padding:6px 14px;border-bottom:1px solid var(--l);flex-wrap:wrap}header img{width:28px;height:28px;border-radius:4px}header h1{font-size:16px;margin:0;font-weight:650}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--l);flex-wrap:wrap;background:var(--bg)}header img{width:30px;height:30px;border-radius:6px}header h1{font-size:18px;margin:0;font-weight:600}#th{background:var(--p);color:var(--t);border:1px solid var(--l);border-radius:8px;padding:4px 10px;font:inherit;cursor:pointer}header .links{display:flex;gap:8px;flex-wrap:wrap}header .links a{border:1px solid var(--l);border-radius:8px;padding:4px 10px;font-size:13px;text-decoration:none;background:var(--p);color:var(--acc)}header .links a:hover{border-color:var(--acc)}
 nav{display:flex;gap:4px;flex-wrap:wrap}nav button,.btn,select,input[type=text]{background:var(--p);color:var(--t);border:1px solid var(--l);border-radius:6px;padding:4px 10px;font:inherit;cursor:pointer}
 nav button.on,.btn.on{border-color:var(--acc);color:var(--acc)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc)}
 #status{margin-left:auto;color:var(--m);font-size:12px}main{flex:1;min-height:0;position:relative}.tab{position:absolute;inset:0;display:none;overflow:auto}.tab.on{display:flex}
@@ -21,7 +22,7 @@ canvas{display:block;background:#05070c;border:1px solid var(--l);border-radius:
 @media(max-width:1000px){.tab.on{flex-direction:column}.side,.det{width:auto;border:0}}
 </style></head><body>
 <header><img src="%%FAVICON%%" alt=""><h1>Equation Space Gallery</h1>
-<nav id="nav"></nav><span id="status">loading…</span></header>
+<nav id="nav"></nav><span id="status">loading…</span><span class="links"><a href="https://michaelrendier.github.io/gallery/SedenionSpectralRelativity.html">← SedenionSpectralRelativity (repository page)</a><a href="https://michaelrendier.github.io/">All galleries</a></span><button id="th" title="light / dark">☾ / ☀</button></header>
 <main>
 <section class="tab" id="t-routes"><div class="col mid" id="routes"></div></section>
 <section class="tab" id="t-catalog"><div class="col side" id="cf"></div><div class="mid" style="display:flex;flex-direction:column;min-width:0"><div class="m small" style="padding:6px 14px" id="clcount"></div><div style="flex:1;min-height:0"><div id="cl"><div id="clin"></div></div></div></div><div class="col det" id="cd"><div class="m small">Select an entry to see its word, its walk through the sedenion basis, whether its address is its own, and its route in Ĥ_RB.</div></div></section>
@@ -199,4 +200,4 @@ if(h.get("id")&&curTab==="catalog"){const i=R.findIndex(r=>r.id===h.get("id"));i
 if(h.get("node")&&curTab==="tree"){TS.sel=h.get("node");showNode(TS.sel);drawTree()}
 if(h.get("unit")&&curTab==="units"){showUnit(h.get("unit"))}
 document.body.dataset.ready="1";
-</script></body></html>
+</script><script>(function(){var r=document.documentElement,K="vq-theme";try{var t=localStorage.getItem(K);if(t)r.dataset.theme=t}catch(e){}var b=document.getElementById("th");if(b)b.onclick=function(){var d=getComputedStyle(r).getPropertyValue("--bg").trim()==="#0d1020";r.dataset.theme=d?"light":"dark";try{localStorage.setItem(K,r.dataset.theme)}catch(e){}}})();</script></body></html>
