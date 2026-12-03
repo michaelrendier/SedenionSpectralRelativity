@@ -36,5 +36,6 @@ Programs this repository's own files call, found by scanning its source (`ValaQu
 |---|---|---|---|
 | Blender (renders, headless `blender -b -P`) | `blender` | installed | `sudo apt install blender` |
 | a C compiler (gcc, make) for the C code | `gcc` | installed | `sudo apt install build-essential` |
+| git | `git` | installed | `sudo apt install git` |
 | curl | `curl` | installed | `sudo apt install curl` |
 <!-- system-software:end -->
