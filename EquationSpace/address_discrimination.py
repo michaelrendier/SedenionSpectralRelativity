@@ -2,7 +2,7 @@
 import sys, os, collections, random
 sys.path.insert(0, os.path.expanduser("~/Projects/ThePlace")); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import address as A
-from ValaQuenta.modules.emerger import maths as E
+from ValaQuenta.engines.sedenion_algebra.emerger import maths as E
 def out_key(x):
     s = E.sigma_rb(x); fo = E.emerge(x)["firing_order"]
     return (tuple(map(str, s["tilt"])), tuple(map(str, s["axis"])), E.gain_class(x), str(fo.get("precession_step_of_12")), str(fo.get("entry_bracket_index")), str(fo.get("canonical")))

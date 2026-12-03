@@ -2,7 +2,7 @@
 """
 sedenion_spin_wobble.py — Spin and Wobble, Embedded in the 16 Prime Channels
 =============================================================================
-Sedenion form of ValaQuenta/modules/spectral_primes/ and GenerationalLineage/
+Sedenion form of ValaQuenta/engines/riemann_and_primes/spectral_primes/ and GenerationalLineage/
 engine/toolsets/spectral_primes.py (2026-09-26). Same construction this repo
 already uses everywhere else: the 16 sedenion channels e0..e15 mapped onto
 the 16 primes {2,3,...,53} (README's own CD-tower table), one value per
