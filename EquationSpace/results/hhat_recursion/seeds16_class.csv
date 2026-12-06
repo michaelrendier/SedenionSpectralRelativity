@@ -1,0 +1,1315 @@
+map,N,set,all16,class,period,decided_at_step,last_e0,last_imag_norm_signed
+A,20,primes,-2,cycle (period >= 2),2,65,51.016666666666495,0.0
+A,20,primes,-1,escape Re < -ESC,0,1,-689.9157899471935,129.46732290930888
+A,20,primes,-0.5,cycle (period >= 2),2,65,51.016666666666495,0.0
+A,20,primes,0,cycle (period >= 2),2,65,51.016666666666495,0.0
+A,20,primes,0.25,escape Re < -ESC,0,2,-4.7727394245046794e+22,7.672748490414686e+22
+A,20,primes,0.5,escape Re < -ESC,0,4,-1.9586875405415958e+66,2.251413004337751e+66
+A,20,primes,1,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,2,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,3,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,4,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,5,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,7,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,11,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,13,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,17,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,19,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,23,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,29,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,31,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,37,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,41,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,43,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,47,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,53,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,59,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,61,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,67,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,71,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,73,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,79,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,83,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,89,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,97,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,101,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,103,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,107,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,109,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,113,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,127,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,131,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,137,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,139,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,149,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,151,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,157,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,163,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,167,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,173,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,179,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,181,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,191,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,193,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,197,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,199,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,211,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,223,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,227,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,229,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,233,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,239,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,241,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,251,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,257,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,263,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,269,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,271,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,277,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,281,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,283,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,293,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,307,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,311,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,primes,313,cycle (period >= 2),2,65,1.1197862709100093e-15,0.0
+A,20,integers,-2,escape Re < -ESC,0,1,-2583.207943613013,-1656.5073134064473
+A,20,integers,-1,escape Re < -ESC,0,2,-2.90726021222573e+76,-3.5626724129957096e+76
+A,20,integers,-0.5,cycle (period >= 2),2,65,51.01666666666654,0.0
+A,20,integers,0,cycle (period >= 2),2,65,51.01666666666654,0.0
+A,20,integers,0.25,escape Re < -ESC,0,2,-4.805367602711086e+16,-4135606930198418.0
+A,20,integers,0.5,escape Re < -ESC,0,2,-1248.2273550626167,-3830.546418485639
+A,20,integers,1,phase unresolved,0,3,3.390162091563191e+35,4.1539633785085835e+35
+A,20,integers,2,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,3,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,4,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,5,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,7,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,11,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,13,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,17,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,19,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,23,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,29,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,31,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,37,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,41,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,43,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,47,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,53,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,59,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,61,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,67,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,71,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,73,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,79,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,83,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,89,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,97,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,101,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,103,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,107,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,109,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,113,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,127,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,131,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,137,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,139,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,149,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,151,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,157,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,163,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,167,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,173,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,179,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,181,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,191,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,193,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,197,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,199,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,211,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,223,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,227,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,229,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,233,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,239,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,241,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,251,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,257,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,263,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,269,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,271,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,277,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,281,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,283,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,293,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,307,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,311,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,integers,313,cycle (period >= 2),2,65,1.119786270909978e-15,0.0
+A,20,random,-2,cycle (period >= 2),2,65,51.016666666666666,0.0
+A,20,random,-1,escape Re < -ESC,0,1,-1184.1969636656486,-36.43608071563081
+A,20,random,-0.5,cycle (period >= 2),2,65,51.016666666666666,0.0
+A,20,random,0,cycle (period >= 2),2,65,51.016666666666666,0.0
+A,20,random,0.25,phase unresolved,0,2,2.1115765979019828e+27,5.706930885285627e+25
+A,20,random,0.5,escape Re < -ESC,0,3,-2.3107232679918806e+50,1.0745932159441642e+51
+A,20,random,1,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,2,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,3,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,4,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,5,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,7,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,11,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,13,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,17,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,19,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,23,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,29,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,31,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,37,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,41,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,43,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,47,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,53,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,59,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,61,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,67,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,71,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,73,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,79,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,83,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,89,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,97,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,101,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,103,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,107,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,109,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,113,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,127,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,131,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,137,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,139,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,149,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,151,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,157,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,163,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,167,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,173,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,179,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,181,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,191,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,193,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,197,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,199,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,211,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,223,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,227,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,229,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,233,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,239,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,241,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,251,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,257,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,263,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,269,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,271,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,277,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,281,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,283,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,293,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,307,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,311,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,20,random,313,cycle (period >= 2),2,65,4.915731948576408e-31,0.0
+A,65,primes,-2,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,primes,-1,escape Re < -ESC,0,1,-7126.066657570734,7373.7673865424895
+A,65,primes,-0.5,escape Re < -ESC,0,1,-741.6634554434471,-705.9638285507763
+A,65,primes,0,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,primes,0.25,escape Re < -ESC,0,2,-2082148971955.6382,-760023419196.9481
+A,65,primes,0.5,escape Re < -ESC,0,2,-9657964045987.541,-5402688181885.372
+A,65,primes,1,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,2,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,3,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,4,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,5,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,7,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,11,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,13,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,17,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,19,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,23,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,29,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,31,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,37,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,41,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,43,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,47,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,53,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,59,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,61,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,67,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,71,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,73,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,79,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,83,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,89,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,97,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,101,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,103,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,107,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,109,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,113,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,127,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,131,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,137,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,139,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,149,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,151,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,157,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,163,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,167,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,173,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,179,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,181,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,191,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,193,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,197,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,199,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,211,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,223,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,227,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,229,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,233,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,239,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,241,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,251,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,257,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,263,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,269,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,271,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,277,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,281,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,283,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,293,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,307,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,311,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,primes,313,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,-2,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,integers,-1,escape Re < -ESC,0,1,-2212.9202772951735,1344.5757307996487
+A,65,integers,-0.5,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,integers,0,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,integers,0.25,escape Re < -ESC,0,2,-2.0191281294180686e+93,-1.9433366690126001e+93
+A,65,integers,0.5,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,integers,1,escape Re < -ESC,0,2,-1979.970600287245,10538.957456244298
+A,65,integers,2,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,3,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,4,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,5,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,7,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,11,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,13,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,17,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,19,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,23,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,29,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,31,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,37,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,41,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,43,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,47,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,53,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,59,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,61,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,67,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,71,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,73,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,79,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,83,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,89,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,97,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,101,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,103,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,107,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,109,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,113,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,127,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,131,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,137,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,139,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,149,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,151,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,157,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,163,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,167,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,173,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,179,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,181,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,191,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,193,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,197,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,199,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,211,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,223,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,227,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,229,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,233,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,239,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,241,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,251,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,257,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,263,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,269,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,271,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,277,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,281,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,283,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,293,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,307,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,311,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,integers,313,cycle (period >= 2),2,65,3.123593502837426e-50,0.0
+A,65,random,-2,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,random,-1,escape Re < -ESC,0,1,-6656.433538192332,6900.342602047618
+A,65,random,-0.5,escape Re < -ESC,0,1,-804.521647856077,-620.7332971258547
+A,65,random,0,cycle (period >= 2),2,65,165.80416666666667,0.0
+A,65,random,0.25,escape Re < -ESC,0,2,-3.4874052601218345e+18,1.9092540205188675e+18
+A,65,random,0.5,phase unresolved,0,2,24004482234542.66,1361253697077242.8
+A,65,random,1,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,2,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,3,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,4,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,5,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,7,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,11,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,13,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,17,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,19,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,23,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,29,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,31,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,37,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,41,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,43,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,47,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,53,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,59,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,61,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,67,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,71,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,73,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,79,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,83,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,89,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,97,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,101,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,103,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,107,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,109,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,113,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,127,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,131,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,137,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,139,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,149,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,151,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,157,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,163,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,167,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,173,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,179,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,181,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,191,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,193,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,197,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,199,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,211,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,223,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,227,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,229,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,233,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,239,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,241,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,251,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,257,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,263,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,269,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,271,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,277,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,281,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,283,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,293,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,307,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,311,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,65,random,313,cycle (period >= 2),2,65,3.8249603545121907e-100,0.0
+A,49999,primes,-2,phase unresolved,0,1,527426451409082.3,5276729872679883.0
+A,49999,primes,-1,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,primes,-0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,primes,0,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,primes,0.25,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,primes,0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,primes,1,phase unresolved,0,2,57306300340.00255,-154195044601.4391
+A,49999,primes,2,escape Re < -ESC,0,2,-3462.279024288984,-387.00886140999734
+A,49999,primes,3,escape Re < -ESC,0,2,-49192.95810758092,-52545.61956592452
+A,49999,primes,4,escape Re < -ESC,0,2,-141914.22818747224,-161580.79389725823
+A,49999,primes,5,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,7,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,11,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,13,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,17,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,19,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,23,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,29,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,31,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,37,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,41,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,43,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,47,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,53,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,59,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,61,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,67,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,71,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,73,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,79,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,83,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,89,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,97,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,101,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,103,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,107,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,109,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,113,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,127,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,131,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,137,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,139,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,149,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,151,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,157,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,163,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,167,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,173,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,179,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,181,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,191,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,193,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,197,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,199,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,211,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,223,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,227,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,229,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,233,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,239,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,241,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,251,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,257,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,263,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,269,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,271,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,277,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,281,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,283,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,293,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,307,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,311,cycle (period >= 2),2,65,0.0,0.0
+A,49999,primes,313,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,-2,phase unresolved,0,1,23040359415235.867,30703081759622.062
+A,49999,integers,-1,escape Re < -ESC,0,1,-1462375893.6586092,43827910.587917775
+A,49999,integers,-0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,integers,0,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,integers,0.25,escape Re < -ESC,0,1,-6898.7813960379135,968.2703190129455
+A,49999,integers,0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,integers,1,escape Re < -ESC,0,2,-159780867286.54514,160506477159.09995
+A,49999,integers,2,escape Re < -ESC,0,2,-8824.569815119543,6034.833954175336
+A,49999,integers,3,escape Re < -ESC,0,2,-114215.36894862443,1181.0234819080858
+A,49999,integers,4,escape Re < -ESC,0,2,-44649.1101479453,-210512.15906904574
+A,49999,integers,5,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,7,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,11,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,13,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,17,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,19,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,23,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,29,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,31,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,37,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,41,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,43,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,47,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,53,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,59,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,61,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,67,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,71,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,73,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,79,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,83,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,89,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,97,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,101,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,103,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,107,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,109,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,113,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,127,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,131,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,137,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,139,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,149,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,151,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,157,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,163,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,167,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,173,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,179,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,181,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,191,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,193,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,197,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,199,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,211,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,223,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,227,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,229,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,233,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,239,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,241,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,251,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,257,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,263,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,269,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,271,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,277,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,281,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,283,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,293,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,307,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,311,cycle (period >= 2),2,65,0.0,0.0
+A,49999,integers,313,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,-2,phase unresolved,0,1,500678438875736.2,5759776510406551.0
+A,49999,random,-1,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,random,-0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,random,0,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,random,0.25,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,random,0.5,cycle (period >= 2),2,65,127539.11583333333,0.0
+A,49999,random,1,escape Re < -ESC,0,2,-19457.74441865556,-6300.090731659464
+A,49999,random,2,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,3,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,4,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,5,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,7,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,11,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,13,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,17,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,19,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,23,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,29,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,31,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,37,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,41,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,43,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,47,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,53,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,59,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,61,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,67,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,71,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,73,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,79,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,83,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,89,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,97,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,101,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,103,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,107,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,109,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,113,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,127,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,131,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,137,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,139,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,149,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,151,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,157,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,163,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,167,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,173,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,179,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,181,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,191,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,193,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,197,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,199,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,211,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,223,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,227,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,229,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,233,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,239,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,241,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,251,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,257,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,263,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,269,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,271,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,277,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,281,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,283,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,293,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,307,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,311,cycle (period >= 2),2,65,0.0,0.0
+A,49999,random,313,cycle (period >= 2),2,65,0.0,0.0
+B,20,primes,-2,fixed point,1,65,0.0,0.0
+B,20,primes,-1,fixed point,1,65,4.8491375649161213e-57,2.5460458132934214e-56
+B,20,primes,-0.5,fixed point,1,65,0.0,0.0
+B,20,primes,0,fixed point,1,65,0.0,0.0
+B,20,primes,0.25,fixed point,1,65,0.0,0.0
+B,20,primes,0.5,cycle (period >= 2),2,255,1.3477102049422842,1.5202662286642156e-10
+B,20,primes,1,cycle (period >= 2),2,274,1.347710175129996,3.905286951035004e-09
+B,20,primes,2,escape Re < -ESC,0,3,-6.66815470887564e+83,1.5751875689128463e+84
+B,20,primes,3,cycle (period >= 2),2,240,1.3477101785695909,1.0205149296148545e-08
+B,20,primes,4,escape Re < -ESC,0,2,-1628.1802692879692,180.49210380519952
+B,20,primes,5,cycle (period >= 2),2,256,1.3477102042134523,-2.3213537889069604e-09
+B,20,primes,7,phase unresolved,0,10,4.37698839347883e+180,-4.480601403391325e+180
+B,20,primes,11,phase unresolved,0,4,8.043683513427852e+75,4.401327852106871e+76
+B,20,primes,13,escape Re < -ESC,0,4,-230.1571349225978,-315.80100193364484
+B,20,primes,17,cycle (period >= 2),2,257,1.3477101747373388,2.7807460253582233e-09
+B,20,primes,19,cycle (period >= 2),2,259,1.3477102008883437,-1.0247143778390982e-08
+B,20,primes,23,escape Re < -ESC,0,6,-354.87943108093765,3096.7165927434726
+B,20,primes,29,cycle (period >= 2),2,265,1.3477102043464892,9.04789576224072e-11
+B,20,primes,31,cycle (period >= 2),2,258,1.3477101744316218,2.6772309514862386e-09
+B,20,primes,37,escape Re < -ESC,0,9,-774.1208283758325,-1814.7240008447764
+B,20,primes,41,cycle (period >= 2),2,274,1.347710174566388,-2.4612322175021646e-10
+B,20,primes,43,cycle (period >= 2),2,266,1.3477102048425937,-3.218793702056445e-10
+B,20,primes,47,cycle (period >= 2),2,268,1.3477101741817539,1.856364134198706e-09
+B,20,primes,53,escape Re < -ESC,0,13,-780406628887952.4,793347860548417.9
+B,20,primes,59,cycle (period >= 2),2,232,1.3477102042302291,-2.244891270656453e-09
+B,20,primes,61,cycle (period >= 2),2,270,1.3477102045607425,-4.9433204123968236e-12
+B,20,primes,67,escape Re < -ESC,0,16,-2045322.2418479538,-14562131.47293434
+B,20,primes,71,cycle (period >= 2),2,273,1.3477101748436973,4.389136846927409e-09
+B,20,primes,73,cycle (period >= 2),2,265,1.347710204722048,-2.5714956186530443e-09
+B,20,primes,79,escape Re < -ESC,0,19,-2.188776832865893e+34,5.409365230972145e+33
+B,20,primes,83,cycle (period >= 2),2,277,1.34771017578426,5.982112918692423e-09
+B,20,primes,89,cycle (period >= 2),2,285,1.3477101760027195,-8.019753286931884e-09
+B,20,primes,97,cycle (period >= 2),2,278,1.3477101877912354,-1.485975117509001e-08
+B,20,primes,101,cycle (period >= 2),2,277,1.3477102049658818,6.31017213044127e-10
+B,20,primes,103,cycle (period >= 2),2,296,1.3477101771649598,-9.554650035277944e-09
+B,20,primes,107,escape Re < -ESC,0,25,-7801229.170832345,8735372.184210146
+B,20,primes,109,cycle (period >= 2),2,289,1.3477101769748565,8.398798706506151e-09
+B,20,primes,113,cycle (period >= 2),2,280,1.347710204462551,2.882531290369415e-09
+B,20,primes,127,cycle (period >= 2),2,283,1.347710205035089,-7.340330451667624e-11
+B,20,primes,131,cycle (period >= 2),2,285,1.347710199897035,-1.0537679095067446e-08
+B,20,primes,137,phase unresolved,0,33,1.86491645602055e+17,5.928468685349633e+16
+B,20,primes,139,no period <= 64 found,0,300,1.3477101852978506,2.004016309860042e-08
+B,20,primes,149,escape Re < -ESC,0,35,-1.2205689198991475e+35,-2.569759165547731e+34
+B,20,primes,151,cycle (period >= 2),2,296,1.347710177504868,-9.143260306517718e-09
+B,20,primes,157,cycle (period >= 2),2,293,1.3477101747199438,9.233459788863119e-10
+B,20,primes,163,escape Re < -ESC,0,38,-106672988910.64395,-44653653348.912994
+B,20,primes,167,cycle (period >= 2),2,295,1.3477101740964081,2.0246151718670196e-09
+B,20,primes,173,fixed point,1,65,-2.0239882378089342e-11,2.5240950296371237e-11
+B,20,primes,179,cycle (period >= 2),2,297,1.3477101742753141,6.34477881162838e-10
+B,20,primes,181,cycle (period >= 2),2,298,1.3477101780682232,1.0845494200318135e-08
+B,20,primes,191,fixed point,1,65,2.8121959409508357e-73,-1.1019949992045075e-73
+B,20,primes,193,fixed point,1,65,0.0,0.0
+B,20,primes,197,cycle (period >= 2),2,299,1.3477102047187728,3.8872307079063836e-10
+B,20,primes,199,no period <= 64 found,0,300,1.3477101684136452,-2.3654926782055712e-08
+B,20,primes,211,cycle (period >= 2),2,300,1.3477102039582471,4.230197848151894e-09
+B,20,primes,223,no period <= 64 found,0,300,1.3477101668099511,4.90658461426232e-10
+B,20,primes,227,cycle (period >= 2),2,293,1.3477101749118054,-5.23496634754749e-09
+B,20,primes,229,escape Re < -ESC,0,53,-3672.9386079176575,-1074.700845961389
+B,20,primes,233,phase unresolved,0,67,9.01549257910585e+19,-6.277952472682008e+19
+B,20,primes,239,no period <= 64 found,0,300,1.3477101617840541,1.4322160497972196e-08
+B,20,primes,241,no period <= 64 found,0,300,1.3477102275272037,-2.657604916908052e-09
+B,20,primes,251,cycle (period >= 2),2,294,1.347710181206423,1.3378968684818827e-08
+B,20,primes,257,escape Re < -ESC,0,73,-4.650042765308409e+119,-9.201067221953503e+117
+B,20,primes,263,no period <= 64 found,0,300,1.3477102457757792,-1.0759238829998364e-08
+B,20,primes,269,escape Re < -ESC,0,63,-9.121268362792518e+17,5.5822976420488595e+17
+B,20,primes,271,escape Re < -ESC,0,63,-8.253933052829754e+16,-8.570452446143654e+16
+B,20,primes,277,no period <= 64 found,0,300,1.347710148953501,6.765544069968277e-08
+B,20,primes,281,no period <= 64 found,0,300,1.3477102530883471,5.410292468500356e-08
+B,20,primes,283,no period <= 64 found,0,300,1.3477100982239059,4.5010939986261495e-08
+B,20,primes,293,no period <= 64 found,0,300,1.3477101269676197,-2.5657257468032525e-09
+B,20,primes,307,no period <= 64 found,0,300,1.347710236033726,2.0890683925134702e-08
+B,20,primes,311,phase unresolved,0,73,9.801596973737911e+17,-4.980147349103979e+17
+B,20,primes,313,escape Re < -ESC,0,72,-484.2809631831171,470.58344217020317
+B,20,integers,-2,escape Re < -ESC,0,1,-3004.835513163762,9143.073760583095
+B,20,integers,-1,escape Re < -ESC,0,1,-380.5015604978168,191.61933306415276
+B,20,integers,-0.5,escape Re < -ESC,0,2,-1.4258902229239767e+108,2.3460790019012382e+108
+B,20,integers,0,fixed point,1,65,0.0,0.0
+B,20,integers,0.25,escape Re < -ESC,0,4,-3941.1444331678968,1813.3532042519914
+B,20,integers,0.5,fixed point,1,65,0.0,0.0
+B,20,integers,1,escape Re < -ESC,0,2,-736.384103327365,957.9135341699562
+B,20,integers,2,cycle (period >= 2),12,73,0.0,0.0
+B,20,integers,3,cycle (period >= 2),2,65,0.46941666152943406,1.5103841858421562e-28
+B,20,integers,4,escape Re < -ESC,0,2,-426.5483544041842,-73.26699885313576
+B,20,integers,5,cycle (period >= 2),2,65,0.469416661529434,-4.6584625507887594e-35
+B,20,integers,7,cycle (period >= 2),2,65,0.469416661529434,-2.88065357142817e-29
+B,20,integers,11,escape Re < -ESC,0,4,-2.876386160951177e+35,-1.3260640527486746e+35
+B,20,integers,13,fixed point,1,65,-1.3564183124637264e-30,1.4514541154715965e-30
+B,20,integers,17,cycle (period >= 2),2,65,0.46941666152943406,7.882406369571458e-33
+B,20,integers,19,cycle (period >= 2),2,65,3.403999920401837,-1.7731608245805197e-30
+B,20,integers,23,escape Re < -ESC,0,6,-349.25500264887734,-792.6488581631411
+B,20,integers,29,fixed point,1,65,0.0,0.0
+B,20,integers,31,cycle (period >= 2),2,65,3.403999920401837,1.4689550869400923e-30
+B,20,integers,37,fixed point,1,65,-1.5099343523906167e-79,-3.905638319785545e-80
+B,20,integers,41,escape Re < -ESC,0,11,-2.5273622965842878e+57,-1.7512857381516023e+57
+B,20,integers,43,cycle (period >= 2),2,65,0.46941666152943406,-1.749496900361887e-27
+B,20,integers,47,cycle (period >= 2),2,65,3.4039999204018376,-3.525598342123e-28
+B,20,integers,53,fixed point,1,65,0.0,0.0
+B,20,integers,59,cycle (period >= 2),2,65,0.469416661529434,-3.145316690321398e-26
+B,20,integers,61,cycle (period >= 2),2,65,0.46941666152943406,-2.877242168980693e-26
+B,20,integers,67,fixed point,1,65,0.0,0.0
+B,20,integers,71,cycle (period >= 2),2,65,0.46941666152943406,6.67964974709847e-23
+B,20,integers,73,cycle (period >= 2),2,65,3.4039999204018376,-5.368600546470811e-27
+B,20,integers,79,escape Re < -ESC,0,19,-2.540002574130068e+19,-2.2474878633757766e+19
+B,20,integers,83,fixed point,1,65,0.0,0.0
+B,20,integers,89,cycle (period >= 2),2,65,0.469416661529434,-1.3303753068286698e-17
+B,20,integers,97,cycle (period >= 2),10,71,0.0,0.0
+B,20,integers,101,cycle (period >= 2),2,65,3.403999920401837,6.027397003877411e-24
+B,20,integers,103,escape Re < -ESC,0,27,-1.069356981883792e+26,2.1352529196271266e+26
+B,20,integers,107,escape Re < -ESC,0,25,-100168.10095080918,55755.05876776092
+B,20,integers,109,escape Re < -ESC,0,29,-216.95037054793053,1663.9075150810756
+B,20,integers,113,cycle (period >= 2),2,65,0.469416661529434,1.4436119651659344e-21
+B,20,integers,127,cycle (period >= 2),2,65,3.4039999204018376,-1.2309164319946003e-20
+B,20,integers,131,cycle (period >= 2),2,65,0.469416661529434,1.1838944635561841e-17
+B,20,integers,137,escape Re < -ESC,0,33,-1.5312779639579715e+93,-1.471951482333907e+92
+B,20,integers,139,escape Re < -ESC,0,41,-964.4030512715491,2019.8239044648833
+B,20,integers,149,phase unresolved,0,35,6.376783633492267e+19,1.4564153530721783e+20
+B,20,integers,151,escape Re < -ESC,0,36,-2.1886555819672638e+58,-2.335895339467583e+58
+B,20,integers,157,cycle (period >= 2),2,65,0.4694166615294366,8.737435938659503e-16
+B,20,integers,163,fixed point,1,65,0.0,0.0
+B,20,integers,167,cycle (period >= 2),2,65,0.4694166615275622,-1.0720719117756927e-12
+B,20,integers,173,escape Re < -ESC,0,41,-1.828396454871245e+29,-1.7224345141370527e+30
+B,20,integers,179,phase unresolved,0,45,4945459002390.4795,-3057916264357.0293
+B,20,integers,181,phase unresolved,0,50,2.3880475302032404e+36,4.465457632031544e+35
+B,20,integers,191,fixed point,1,65,5.038985682198528e-26,-2.8823828478846285e-25
+B,20,integers,193,cycle (period >= 2),2,72,3.403999920415598,4.8374417004203196e-11
+B,20,integers,197,cycle (period >= 2),2,65,3.403999920395339,-4.299478823409282e-12
+B,20,integers,199,cycle (period >= 2),2,80,3.403999920388423,1.7845016199885753e-10
+B,20,integers,211,cycle (period >= 2),2,70,3.403999920249584,-8.279222348659585e-11
+B,20,integers,223,cycle (period >= 2),2,69,3.4039999205726392,2.013027942522458e-10
+B,20,integers,227,phase unresolved,0,65,1.2038204322853967e+42,2.1464182435021708e+42
+B,20,integers,229,fixed point,1,65,-7.983624468837648e-30,7.750709924878561e-30
+B,20,integers,233,escape Re < -ESC,0,55,-9.251938868732668e+85,4.1911093920171144e+85
+B,20,integers,239,cycle (period >= 2),2,76,0.4694166614261387,-4.008608206446542e-11
+B,20,integers,241,escape Re < -ESC,0,63,-108056.07088283065,36357.728785662955
+B,20,integers,251,cycle (period >= 2),2,88,3.4039999203521276,1.5289944097727954e-11
+B,20,integers,257,phase unresolved,0,67,5.22617229462329e+61,-4.2425562294411316e+61
+B,20,integers,263,cycle (period >= 2),17,69,0.0,0.0
+B,20,integers,269,fixed point,1,65,2.833103043274978e-21,3.1243846483678467e-21
+B,20,integers,271,escape Re < -ESC,0,63,-1169361456766.032,3844313387195.077
+B,20,integers,277,cycle (period >= 2),20,75,7.164263412732614e-183,5.2783164130710855e-183
+B,20,integers,281,escape Re < -ESC,0,70,-8.383682275661752e+102,-4.428530840886918e+103
+B,20,integers,283,cycle (period >= 2),14,71,6.078996713324455e-22,-4.112183910531322e-23
+B,20,integers,293,cycle (period >= 2),2,85,3.4039999202196642,4.228782937874333e-11
+B,20,integers,307,cycle (period >= 2),2,96,3.403999920434959,-1.2312336711666871e-11
+B,20,integers,311,escape Re < -ESC,0,73,-6.501932279561751e+127,-9.363749775675243e+127
+B,20,integers,313,escape Re < -ESC,0,72,-179.8282417023704,109.39293259461674
+B,20,random,-2,fixed point,1,65,0.0,0.0
+B,20,random,-1,fixed point,1,65,-7.127693403996383e-162,8.364378128085547e-162
+B,20,random,-0.5,cycle (period >= 2),23,80,1.373051742403144e-32,-1.0997662463346155e-32
+B,20,random,0,fixed point,1,65,0.0,0.0
+B,20,random,0.25,fixed point,1,65,0.0,0.0
+B,20,random,0.5,cycle (period >= 2),4,158,0.21665557908285535,8.06681567098305e-11
+B,20,random,1,phase unresolved,0,8,6.904411158657394e+36,-3.495943600951086e+36
+B,20,random,2,phase unresolved,0,3,3.5125113603739775e+26,-8.800913972048767e+25
+B,20,random,3,escape Re < -ESC,0,9,-2418041.522326017,-10238872.052788766
+B,20,random,4,fixed point,1,65,-1.3073481200213554e-11,7.75660220894602e-12
+B,20,random,5,cycle (period >= 2),4,162,0.2166555831830284,-4.767566670997887e-10
+B,20,random,7,escape Re < -ESC,0,74,-21488019212.213066,30397925358.73248
+B,20,random,11,escape Re < -ESC,0,32,-5478173637911.334,-2324776219398.9814
+B,20,random,13,fixed point,1,65,0.0,0.0
+B,20,random,17,escape Re < -ESC,0,12,-455697.4538118099,1621562.7220031766
+B,20,random,19,cycle (period >= 2),4,160,0.21665558319276787,1.8030526868764362e-10
+B,20,random,23,phase unresolved,0,12,9.973204285375085e+31,-3.083758702458346e+31
+B,20,random,29,escape Re < -ESC,0,14,-23461.55187768394,-31510.582109867595
+B,20,random,31,escape Re < -ESC,0,62,-16513121888.402048,1040313077.9708166
+B,20,random,37,escape Re < -ESC,0,18,-10727886102.699617,-8203292963.971263
+B,20,random,41,fixed point,1,65,0.0,0.0
+B,20,random,43,phase unresolved,0,21,1.8782842687081994e+159,5.55796749390204e+158
+B,20,random,47,fixed point,1,65,-5.040734140427743e-147,-1.302497069745855e-146
+B,20,random,53,fixed point,1,65,2.568213171765646e-12,-3.1880181392720536e-12
+B,20,random,59,phase unresolved,0,31,2.4167960863882943e+154,8.714742437993544e+152
+B,20,random,61,cycle (period >= 2),4,185,0.2166555793802071,4.710014781842244e-10
+B,20,random,67,cycle (period >= 2),4,188,0.21665558306413057,6.223030059347193e-11
+B,20,random,71,fixed point,1,65,0.0,0.0
+B,20,random,73,phase unresolved,0,36,5.027873108235226e+33,-1.0537355647749484e+34
+B,20,random,79,phase unresolved,0,39,1.8584566035343474e+36,-1.3751996633205187e+36
+B,20,random,83,cycle (period >= 2),4,204,0.21665557920001796,5.764061552510799e-10
+B,20,random,89,fixed point,1,65,1.0826113785043505e-96,7.622695933247278e-97
+B,20,random,97,phase unresolved,0,46,2.289696473370219e+94,-1.121262657850088e+95
+B,20,random,101,phase unresolved,0,53,4.1610712242764146e+21,-4.456806090587604e+22
+B,20,random,103,escape Re < -ESC,0,53,-19029453.24156893,48284694.80364224
+B,20,random,107,fixed point,1,65,0.0,0.0
+B,20,random,109,cycle (period >= 2),4,207,0.21665557933606006,-1.536746677514766e-10
+B,20,random,113,cycle (period >= 2),4,221,0.2166555828325194,-6.690248543170068e-11
+B,20,random,127,escape Re < -ESC,0,60,-9.955062385636888e+25,-8.355148014011383e+24
+B,20,random,131,fixed point,1,65,-6.75123345377825e-16,3.5109002274211457e-15
+B,20,random,137,escape Re < -ESC,0,72,-3499.7736732080875,2958.928804439853
+B,20,random,139,phase unresolved,0,65,2.9254084910833553e+19,1.9466466537745388e+19
+B,20,random,149,phase unresolved,0,73,1.8508566267734576e+16,-4217216235367975.5
+B,20,random,151,escape Re < -ESC,0,105,-1637.0730558286746,3784.897337684463
+B,20,random,157,cycle (period >= 2),4,231,0.216655581523259,1.9042198222929127e-09
+B,20,random,163,fixed point,1,65,7.797328483292598e-13,-4.0753127903205485e-13
+B,20,random,167,fixed point,1,65,-3.519158212710957e-15,-1.167442794613094e-16
+B,20,random,173,fixed point,1,65,-6.42113746156313e-19,6.170324945374417e-19
+B,20,random,179,fixed point,1,65,-1.50076615187324e-24,2.249492927722956e-22
+B,20,random,181,fixed point,1,65,-1.3723973567094396e-23,-3.7105382848481725e-24
+B,20,random,191,fixed point,1,65,1.430439320354654e-29,-2.835331425989619e-31
+B,20,random,193,fixed point,1,65,-2.126421432511574e-31,8.781858478281957e-31
+B,20,random,197,fixed point,1,65,2.4618838240050852e-33,-2.6303133576861564e-33
+B,20,random,199,fixed point,1,65,1.210283157148255e-34,1.9258165076135133e-34
+B,20,random,211,fixed point,1,65,1.1964080662738645e-41,-7.968546353191085e-42
+B,20,random,223,fixed point,1,65,-5.2176096248182054e-49,-7.401107546631899e-49
+B,20,random,227,fixed point,1,65,3.5692564373938696e-52,3.5829708971773555e-51
+B,20,random,229,fixed point,1,65,-2.2419558668406275e-52,-3.574240803407115e-53
+B,20,random,233,fixed point,1,65,7.056458889030302e-55,5.623471194645047e-55
+B,20,random,239,fixed point,1,65,2.2417913661715752e-58,-2.834688539348946e-59
+B,20,random,241,fixed point,1,65,-1.8687657931914585e-60,1.4117799532972756e-59
+B,20,random,251,fixed point,1,65,-2.1455124410213867e-66,-1.3981095755634284e-65
+B,20,random,257,fixed point,1,65,-2.878001088656008e-69,-2.0541216976498072e-69
+B,20,random,263,fixed point,1,65,-8.693235782011157e-73,1.57077457118452e-73
+B,20,random,269,fixed point,1,65,-1.2335122388876197e-76,1.8288337751054694e-76
+B,20,random,271,fixed point,1,65,-9.158826805536602e-78,-1.0442141321091554e-77
+B,20,random,277,fixed point,1,65,-3.461397148953837e-81,-1.8061856464909698e-82
+B,20,random,281,fixed point,1,65,1.158640945366162e-83,7.37598624853197e-84
+B,20,random,283,fixed point,1,65,-6.346323807146144e-85,5.870973009404667e-85
+B,20,random,293,fixed point,1,65,4.391836860638765e-91,-7.319853526742449e-91
+B,20,random,307,fixed point,1,65,2.322622001514439e-99,-2.3890236921843395e-99
+B,20,random,311,fixed point,1,65,-1.2654247936892372e-101,3.70356156907572e-102
+B,20,random,313,fixed point,1,65,-2.266983837237571e-104,-8.290571425036428e-103
+B,65,primes,-2,escape Re < -ESC,0,1,-4000780.4707080186,-3312659.50918008
+B,65,primes,-1,fixed point,1,65,0.0,0.0
+B,65,primes,-0.5,escape Re < -ESC,0,1,-390.5630896227124,701.4205893447685
+B,65,primes,0,fixed point,1,65,0.0,0.0
+B,65,primes,0.25,phase unresolved,0,2,1.654153235327179e+26,-9.802746273929041e+25
+B,65,primes,0.5,fixed point,1,65,4.1759424890415624e-23,6.749943204644303e-23
+B,65,primes,1,cycle (period >= 2),4,238,0.16295999183368795,1.5009493125946914e-10
+B,65,primes,2,escape Re < -ESC,0,2,-796.5058600812421,379.7070254658941
+B,65,primes,3,cycle (period >= 2),4,261,0.16295998529172168,1.4493518612764702e-09
+B,65,primes,4,escape Re < -ESC,0,2,-31477.656674135167,4620.371112361069
+B,65,primes,5,phase unresolved,0,9,3.4884369210328247e+31,-2.818103903625457e+30
+B,65,primes,7,escape Re < -ESC,0,5,-224.26186439244734,68.5017852113814
+B,65,primes,11,escape Re < -ESC,0,3,-174111.1124007351,-161326.495073996
+B,65,primes,13,escape Re < -ESC,0,15,-503.41208068037,-322.05509082742594
+B,65,primes,17,fixed point,1,65,-6.403811290162872e-25,-1.5535887956373269e-24
+B,65,primes,19,escape Re < -ESC,0,11,-104.7803581350523,-44.69345896996095
+B,65,primes,23,fixed point,1,65,0.0,0.0
+B,65,primes,29,escape Re < -ESC,0,8,-1.6191322556159605e+26,2.357199427498935e+26
+B,65,primes,31,fixed point,1,65,-1.1015097137152745e-126,-2.4067937763607573e-126
+B,65,primes,37,escape Re < -ESC,0,7,-5158.889660895796,-13726.719072644946
+B,65,primes,41,phase unresolved,0,9,2.734822336085363e+100,-3.888120452770044e+99
+B,65,primes,43,phase unresolved,0,19,1307913308226604.0,439309358110836.7
+B,65,primes,47,cycle (period >= 2),4,244,0.16295998933282882,-3.2025606246526945e-09
+B,65,primes,53,phase unresolved,0,10,2.3876336067246964e+26,3.1296627511838724e+26
+B,65,primes,59,cycle (period >= 2),4,237,0.16295998508751716,7.756952380770181e-11
+B,65,primes,61,cycle (period >= 2),4,126,0.909841934467021,0.6048694638947074
+B,65,primes,67,fixed point,1,65,0.0,0.0
+B,65,primes,71,escape Re < -ESC,0,21,-3.759011658339934e+153,4.311481784070343e+153
+B,65,primes,73,fixed point,1,65,0.0,0.0
+B,65,primes,79,escape Re < -ESC,0,14,-14768547776.070803,10846954291.432632
+B,65,primes,83,escape Re < -ESC,0,18,-4.744501772449637e+48,-1.6749773944042773e+49
+B,65,primes,89,escape Re < -ESC,0,22,-8962.239118076324,2078.062839906067
+B,65,primes,97,escape Re < -ESC,0,32,-124094352851.95549,225030776487.48715
+B,65,primes,101,cycle (period >= 2),4,248,0.16295999195581623,2.2524404009162547e-12
+B,65,primes,103,escape Re < -ESC,0,20,-9.422474221269802e+98,2.3585096744862186e+99
+B,65,primes,107,escape Re < -ESC,0,19,-1.8254883844986536e+160,-1.157468526733142e+159
+B,65,primes,109,fixed point,1,65,0.0,0.0
+B,65,primes,113,cycle (period >= 2),4,254,0.1629599916723208,-3.5005073271613795e-10
+B,65,primes,127,escape Re < -ESC,0,84,-2482.374921665708,-826.4658406228112
+B,65,primes,131,cycle (period >= 2),4,286,0.16295998922426502,-3.4727744145429667e-09
+B,65,primes,137,cycle (period >= 2),4,272,0.1629599916759789,1.943951381460807e-10
+B,65,primes,139,escape Re < -ESC,0,67,-432.2619718268771,452.79460255612014
+B,65,primes,149,escape Re < -ESC,0,25,-109.82787383412371,-156.42652739848214
+B,65,primes,151,escape Re < -ESC,0,28,-3984603088.5511923,-5290144109.275464
+B,65,primes,157,fixed point,1,65,0.0,0.0
+B,65,primes,163,escape Re < -ESC,0,28,-6.381253179149789e+26,1.4820747125237732e+26
+B,65,primes,167,fixed point,1,65,0.0,0.0
+B,65,primes,173,cycle (period >= 2),4,280,0.16295999166385838,-1.1415275685477858e-09
+B,65,primes,179,cycle (period >= 2),4,153,0.9098419318169705,-0.6048694650438894
+B,65,primes,181,phase unresolved,0,36,3.396644076110421e+223,-1.2337410596555616e+224
+B,65,primes,191,fixed point,1,65,-7.774277158513477e-38,-1.2673893144273606e-37
+B,65,primes,193,escape Re < -ESC,0,42,-2.446732516859481e+131,-3.786440519683229e+131
+B,65,primes,197,fixed point,1,65,0.0,0.0
+B,65,primes,199,fixed point,1,65,0.0,0.0
+B,65,primes,211,cycle (period >= 2),4,278,0.16295999171142148,1.1237859686429578e-09
+B,65,primes,223,cycle (period >= 2),4,274,0.16295998497087866,1.3417129059363477e-10
+B,65,primes,227,escape Re < -ESC,0,39,-7.227488405215901e+17,1.7964789148042322e+18
+B,65,primes,229,fixed point,1,65,0.0,0.0
+B,65,primes,233,fixed point,1,65,0.0,0.0
+B,65,primes,239,escape Re < -ESC,0,43,-161.75714445312653,330.823048269761
+B,65,primes,241,cycle (period >= 2),14,75,0.0,0.0
+B,65,primes,251,cycle (period >= 2),4,286,0.16295999091574664,2.3770154422313446e-09
+B,65,primes,257,fixed point,1,65,0.0,0.0
+B,65,primes,263,fixed point,1,65,5.579322958342879e-50,-7.632823057692073e-51
+B,65,primes,269,phase unresolved,0,46,7.253583991520845e+167,-3.682388167656342e+167
+B,65,primes,271,phase unresolved,0,46,7.022606843772797e+58,1.0397326895855227e+59
+B,65,primes,277,cycle (period >= 2),4,287,0.16295998623700222,2.2019963410497665e-09
+B,65,primes,281,cycle (period >= 2),4,173,0.9098419344146443,0.6048694639209302
+B,65,primes,283,escape Re < -ESC,0,52,-1298428759462.0334,-2662482283981.841
+B,65,primes,293,escape Re < -ESC,0,60,-58291368.88413906,60997122.18887292
+B,65,primes,307,cycle (period >= 2),4,286,0.16295999138391057,-1.3028606681465892e-09
+B,65,primes,311,escape Re < -ESC,0,52,-251.42924919121074,1077.5473224721704
+B,65,primes,313,escape Re < -ESC,0,52,-100.09988006747594,39.98334825021549
+B,65,integers,-2,escape Re < -ESC,0,1,-99536.16889349098,-265313.6703608571
+B,65,integers,-1,fixed point,1,65,0.0,0.0
+B,65,integers,-0.5,escape Re < -ESC,0,48,-585.7683274189013,-175.36546342361626
+B,65,integers,0,fixed point,1,65,0.0,0.0
+B,65,integers,0.25,escape Re < -ESC,0,2,-19082353413.20654,289253947.27771795
+B,65,integers,0.5,phase unresolved,0,4,115440191905883.1,-258148410577360.47
+B,65,integers,1,escape Re < -ESC,0,11,-55359471430.27144,-73456238181.14159
+B,65,integers,2,escape Re < -ESC,0,2,-197.2384329516535,-2813.9751360683945
+B,65,integers,3,fixed point,1,65,0.0,0.0
+B,65,integers,4,escape Re < -ESC,0,2,-4958.82307981626,-1134.920189336589
+B,65,integers,5,escape Re < -ESC,0,27,-1.1829410417587717e+37,-4.517990628484828e+36
+B,65,integers,7,escape Re < -ESC,0,50,-1.2473230410391093e+70,-2.852208714724667e+70
+B,65,integers,11,escape Re < -ESC,0,3,-18149.494923198075,-10694.648705911064
+B,65,integers,13,phase unresolved,0,18,9.661024396008611e+173,1.308205999621156e+174
+B,65,integers,17,fixed point,1,65,0.0,0.0
+B,65,integers,19,escape Re < -ESC,0,8,-296.27338139955424,704.9368028009619
+B,65,integers,23,fixed point,1,65,0.0,0.0
+B,65,integers,29,phase unresolved,0,34,8.1474251042844e+16,-2.94694320778005e+16
+B,65,integers,31,escape Re < -ESC,0,34,-1.423119628336372e+52,-1.3354159572973831e+53
+B,65,integers,37,fixed point,1,65,0.0,0.0
+B,65,integers,41,escape Re < -ESC,0,8,-376.4571687628571,-583.0273287791861
+B,65,integers,43,escape Re < -ESC,0,9,-52899.488372237865,-21374.264096289808
+B,65,integers,47,escape Re < -ESC,0,22,-455.33549992900146,417.4378928165904
+B,65,integers,53,escape Re < -ESC,0,10,-1.159406074490669e+18,1.5436447055609446e+18
+B,65,integers,59,escape Re < -ESC,0,29,-722.8666766098971,-7628.651931343005
+B,65,integers,61,fixed point,1,65,0.0,0.0
+B,65,integers,67,escape Re < -ESC,0,12,-672772.0349230121,-147232.7373869124
+B,65,integers,71,fixed point,1,65,-5.682602269296547e-30,5.8804185963156544e-30
+B,65,integers,73,phase unresolved,0,65,9.382870137129256e+143,-8.665999244409708e+143
+B,65,integers,79,fixed point,1,65,0.0,0.0
+B,65,integers,83,fixed point,1,65,0.0,0.0
+B,65,integers,89,escape Re < -ESC,0,18,-15752.192721309573,-16294.22571044542
+B,65,integers,97,fixed point,1,65,0.0,0.0
+B,65,integers,101,escape Re < -ESC,0,30,-527.8668885056012,109.94480780553785
+B,65,integers,103,escape Re < -ESC,0,57,-5.3092352604055304e+16,7052692526324293.0
+B,65,integers,107,phase unresolved,0,19,5.0072048963808325e+81,-1.6057957031185144e+80
+B,65,integers,109,escape Re < -ESC,0,19,-2863555.8687421805,136308.1712975694
+B,65,integers,113,phase unresolved,0,36,4.729366771654536e+16,-9.516755386870304e+16
+B,65,integers,127,fixed point,1,65,5.093508275463635e-72,1.888252489837436e-71
+B,65,integers,131,escape Re < -ESC,0,31,-164803.67334391066,147709.2143257655
+B,65,integers,137,fixed point,1,65,0.0,0.0
+B,65,integers,139,fixed point,1,65,0.0,0.0
+B,65,integers,149,escape Re < -ESC,0,26,-1.281786616307902e+145,-6.356486240748933e+144
+B,65,integers,151,phase unresolved,0,27,1.8361195259621836e+130,-5.854901679343317e+130
+B,65,integers,157,phase unresolved,0,35,1.7273570110499504e+49,-9.912223834299138e+49
+B,65,integers,163,escape Re < -ESC,0,28,-2.8397091516610616e+18,-5.1442212225273344e+17
+B,65,integers,167,escape Re < -ESC,0,42,-5.598178771167648e+32,-4.049307889015176e+32
+B,65,integers,173,fixed point,1,65,7.376935960005007e-99,-6.445133761725279e-99
+B,65,integers,179,phase unresolved,0,38,2.8295369296872983e+32,3.484320786548946e+33
+B,65,integers,181,fixed point,1,65,-2.4422034320110478e-12,-2.2417672598994962e-13
+B,65,integers,191,phase unresolved,0,47,4.520235937196868e+25,-1.336597125110251e+25
+B,65,integers,193,fixed point,1,65,0.0,0.0
+B,65,integers,197,escape Re < -ESC,0,43,-168.1386185178895,-57.571814061565824
+B,65,integers,199,escape Re < -ESC,0,36,-1.7431021603006032e+17,-5.740651724960412e+16
+B,65,integers,211,phase unresolved,0,82,8.567152045761076e+25,2.6124302857748183e+26
+B,65,integers,223,phase unresolved,0,46,2.319589261481236e+42,3.001934068407869e+43
+B,65,integers,227,escape Re < -ESC,0,44,-28795.104442169562,581.2555124400652
+B,65,integers,229,escape Re < -ESC,0,39,-2941768407.5055804,-17284617640.56698
+B,65,integers,233,fixed point,1,65,1.7443561301322886e-10,2.4909951476104557e-10
+B,65,integers,239,fixed point,1,65,0.0,0.0
+B,65,integers,241,fixed point,1,65,-8.578595806822859e-37,-4.692275625977283e-37
+B,65,integers,251,phase unresolved,0,49,365990817424916.2,210171961423407.4
+B,65,integers,257,fixed point,1,65,2.925309049470325e-235,3.931885042279782e-236
+B,65,integers,263,escape Re < -ESC,0,46,-597.4110128988907,-1015.777184689372
+B,65,integers,269,phase unresolved,0,46,5.775741967131633e+40,7.271416779715718e+41
+B,65,integers,271,phase unresolved,0,46,1.0546801056830827e+42,2.3738852605594846e+42
+B,65,integers,277,escape Re < -ESC,0,59,-473.10122398953973,32.712764701389446
+B,65,integers,281,escape Re < -ESC,0,49,-269915.6682021232,-1769604.2973430064
+B,65,integers,283,escape Re < -ESC,0,54,-1941.6520666091033,979.42104484597
+B,65,integers,293,fixed point,1,65,-3.02275449632e-312,-3.33354946758e-312
+B,65,integers,307,escape Re < -ESC,0,64,-36725.11723934007,-133599.4630293649
+B,65,integers,311,escape Re < -ESC,0,52,-434.6388400826598,-359.199758573228
+B,65,integers,313,escape Re < -ESC,0,53,-6.9641088293884515e+118,-4.921224341679696e+119
+B,65,random,-2,escape Re < -ESC,0,1,-4999893.998931194,-4052514.914693358
+B,65,random,-1,fixed point,1,65,0.0,0.0
+B,65,random,-0.5,escape Re < -ESC,0,1,-313.5383353836221,732.433631023023
+B,65,random,0,fixed point,1,65,0.0,0.0
+B,65,random,0.25,escape Re < -ESC,0,2,-5.1466504458323995e+31,1.7219103256210004e+32
+B,65,random,0.5,fixed point,1,65,0.0,0.0
+B,65,random,1,fixed point,1,65,0.0,0.0
+B,65,random,2,escape Re < -ESC,0,2,-514.6973850254644,-131.3195935348653
+B,65,random,3,escape Re < -ESC,0,3,-4583446306.029392,-2114874597.3800602
+B,65,random,4,escape Re < -ESC,0,5,-5.147365248115784e+32,3.765233975697571e+32
+B,65,random,5,escape Re < -ESC,0,5,-9614.732708525446,-1089.546709554743
+B,65,random,7,phase unresolved,0,16,1.740044865608887e+147,-1.704742667455195e+147
+B,65,random,11,escape Re < -ESC,0,7,-2.6147291784138772e+172,4.9055535242253815e+171
+B,65,random,13,escape Re < -ESC,0,65,-1455.856313230638,-1031.4224445795421
+B,65,random,17,escape Re < -ESC,0,7,-606.4324838392231,1291.7276736666151
+B,65,random,19,escape Re < -ESC,0,20,-7.400287323854022e+75,-2.7102763628424603e+75
+B,65,random,23,phase unresolved,0,9,2.2314140722672154e+23,1.0904938746934591e+20
+B,65,random,29,phase unresolved,0,11,1.177794547541622e+28,-7.678074016008647e+28
+B,65,random,31,escape Re < -ESC,0,44,-188.85739605495644,-772.3651192751677
+B,65,random,37,fixed point,1,65,0.0,0.0
+B,65,random,41,escape Re < -ESC,0,18,-2589.2537870790275,75.76612693546288
+B,65,random,43,escape Re < -ESC,0,15,-1168.5104945860794,3496.5338535390138
+B,65,random,47,cycle (period >= 2),3,65,0.0036317037560471967,4.922689692418734e-16
+B,65,random,53,escape Re < -ESC,0,25,-3312.337329147868,1719.6907779802568
+B,65,random,59,escape Re < -ESC,0,28,-21893.91681689311,-17324.07504180528
+B,65,random,61,phase unresolved,0,23,6856155792309387.0,-9.425246100925816e+16
+B,65,random,67,phase unresolved,0,27,5.727159911699523e+41,-2.1768459621882395e+42
+B,65,random,71,escape Re < -ESC,0,24,-123.08980983369648,-113.4873379741523
+B,65,random,73,phase unresolved,0,27,1.0239025492548514e+32,2.0517366051592605e+32
+B,65,random,79,fixed point,1,65,0.0,0.0
+B,65,random,83,phase unresolved,0,44,21415733091860.3,-54019435752689.45
+B,65,random,89,fixed point,1,65,1.9231552863303052e-155,5.594046351330607e-155
+B,65,random,97,fixed point,1,65,0.0,0.0
+B,65,random,101,phase unresolved,0,37,2.4860679684937306e+19,1.3963689660254568e+19
+B,65,random,103,phase unresolved,0,37,2.1685006367873613e+122,6.898362226482173e+121
+B,65,random,107,escape Re < -ESC,0,37,-223529222142.44217,-327809143638.1897
+B,65,random,109,escape Re < -ESC,0,42,-4.702289935795293e+22,-1.7007673379321157e+22
+B,65,random,113,fixed point,1,65,-3.015476808380782e-45,1.7956976657643257e-44
+B,65,random,127,escape Re < -ESC,0,43,-576.2122918560478,1676.2260035847678
+B,65,random,131,escape Re < -ESC,0,45,-8.024471716432985e+135,1.6297882549313968e+136
+B,65,random,137,escape Re < -ESC,0,47,-2674.977515416274,5727.010021220589
+B,65,random,139,escape Re < -ESC,0,47,-61180376706117.305,-77041859293501.31
+B,65,random,149,escape Re < -ESC,0,52,-5.07004897182118e+107,-4.779499736532039e+109
+B,65,random,151,escape Re < -ESC,0,53,-430662983608.16437,205985694824.3522
+B,65,random,157,fixed point,1,65,2.4539786882583494e-14,1.709762597656251e-14
+B,65,random,163,fixed point,1,65,-5.861356257627563e-40,4.914511793462897e-41
+B,65,random,167,escape Re < -ESC,0,56,-526525.397550161,-202491.23537208783
+B,65,random,173,escape Re < -ESC,0,58,-2222.1699636137537,30913.60141221066
+B,65,random,179,escape Re < -ESC,0,66,-64760264803.106606,-30256380240.26383
+B,65,random,181,escape Re < -ESC,0,61,-1.3268352777000161e+28,-2.682830945314243e+28
+B,65,random,191,cycle (period >= 2),18,75,0.0,0.0
+B,65,random,193,cycle (period >= 2),12,70,0.0,0.0
+B,65,random,197,cycle (period >= 2),9,68,3.556689021005753e-15,-2.049966874183729e-13
+B,65,random,199,escape Re < -ESC,0,70,-6.847646118440881e+64,-3.0361913986449497e+66
+B,65,random,211,cycle (period >= 2),30,94,0.0,0.0
+B,65,random,223,fixed point,1,65,-3.0061225765538386e-16,-4.2641435613742927e-16
+B,65,random,227,fixed point,1,65,2.0564249013423747e-19,2.064326478912358e-18
+B,65,random,229,fixed point,1,65,-1.2917014938965954e-19,-2.0592966407555638e-20
+B,65,random,233,fixed point,1,65,4.065574449253098e-22,3.239959470408185e-22
+B,65,random,239,fixed point,1,65,1.2916067169372858e-25,-1.6332040586367527e-26
+B,65,random,241,fixed point,1,65,-1.0766882624723232e-27,8.1339615185966e-27
+B,65,random,251,fixed point,1,65,-1.2361356734227211e-33,-8.05519972135469e-33
+B,65,random,257,fixed point,1,65,-1.658158557283171e-36,-1.1834809528337065e-36
+B,65,random,263,fixed point,1,65,-5.008602449540277e-40,9.050008031750689e-41
+B,65,random,269,fixed point,1,65,-7.106873178356538e-44,1.0536814548099262e-43
+B,65,random,271,fixed point,1,65,-5.2768524314099794e-45,-6.016233300319526e-45
+B,65,random,277,fixed point,1,65,-1.9942818386401917e-48,-1.0406327494370865e-49
+B,65,random,281,fixed point,1,65,6.675502681184687e-51,4.249669940923405e-51
+B,65,random,283,fixed point,1,65,-3.6564305585525354e-52,3.382557488770439e-52
+B,65,random,293,fixed point,1,65,2.530354106315013e-58,-4.2173291077855166e-58
+B,65,random,307,fixed point,1,65,1.3381772377799308e-66,-1.3764345310229242e-66
+B,65,random,311,fixed point,1,65,-7.290737166586571e-69,2.133804720364369e-69
+B,65,random,313,fixed point,1,65,-1.3061213436488094e-71,-4.776607627904404e-70
+B,49999,primes,-2,phase unresolved,0,1,1.5610004940541228e+16,-5738864738584673.0
+B,49999,primes,-1,escape Re < -ESC,0,1,-565061544.9352255,-25979564317.35827
+B,49999,primes,-0.5,escape Re < -ESC,0,1,-14828005.820121823,-25923615.343322933
+B,49999,primes,0,fixed point,1,65,0.0,0.0
+B,49999,primes,0.25,escape Re < -ESC,0,1,-510.5510173743739,1289.6042362468722
+B,49999,primes,0.5,phase unresolved,0,2,2.435392379649083e+140,9.367497243081918e+139
+B,49999,primes,1,fixed point,1,65,0.0,0.0
+B,49999,primes,2,fixed point,1,65,0.0,0.0
+B,49999,primes,3,cycle (period >= 2),2,65,1.1145866611635864,-0.6312792813009603
+B,49999,primes,4,escape Re < -ESC,0,2,-220969193460.58966,74962351739.71556
+B,49999,primes,5,phase unresolved,0,3,1.3920442942090084e+47,-2.3962622860247756e+46
+B,49999,primes,7,fixed point,1,65,0.0,0.0
+B,49999,primes,11,escape Re < -ESC,0,2,-1390.1810560410024,-130.21240714872192
+B,49999,primes,13,escape Re < -ESC,0,2,-169.15103608342483,-285.2012671450548
+B,49999,primes,17,fixed point,1,65,0.0,0.0
+B,49999,primes,19,fixed point,1,65,0.0,0.0
+B,49999,primes,23,escape Re < -ESC,0,3,-2514137.757974929,-3245594.2847840907
+B,49999,primes,29,escape Re < -ESC,0,22,-3.8302142448160287e+18,-1.0946456626597172e+16
+B,49999,primes,31,fixed point,1,65,0.0,0.0
+B,49999,primes,37,phase unresolved,0,4,9.759088479795171e+16,1.3649651040153096e+17
+B,49999,primes,41,fixed point,1,65,0.0,0.0
+B,49999,primes,43,fixed point,1,65,0.0,0.0
+B,49999,primes,47,phase unresolved,0,13,4045958123498071.5,-7885342934379622.0
+B,49999,primes,53,phase unresolved,0,5,1.5134856706705283e+20,-1.474506057063514e+18
+B,49999,primes,59,fixed point,1,65,0.0,0.0
+B,49999,primes,61,fixed point,1,65,1.5491580246425662e-146,2.064621215525517e-146
+B,49999,primes,67,escape Re < -ESC,0,6,-2.9149810565088675e+61,-2.4404399200896667e+61
+B,49999,primes,71,escape Re < -ESC,0,9,-183.66782654344757,-364.0011946032352
+B,49999,primes,73,cycle (period >= 2),4,68,5.741905414387068e-30,3.5538018869936774e-31
+B,49999,primes,79,escape Re < -ESC,0,6,-162.8954910208431,47.76947218248181
+B,49999,primes,83,escape Re < -ESC,0,7,-21707.304394181843,359385.20295278926
+B,49999,primes,89,fixed point,1,65,0.0,0.0
+B,49999,primes,97,escape Re < -ESC,0,18,-5084.4487238234115,-11720.55029813262
+B,49999,primes,101,phase unresolved,0,10,4.1750611549317677e+67,-3.090902208537006e+67
+B,49999,primes,103,fixed point,1,65,0.0,0.0
+B,49999,primes,107,escape Re < -ESC,0,8,-3404.562395317001,223.47678674959707
+B,49999,primes,109,escape Re < -ESC,0,8,-322.7950690014371,-469.7481959233254
+B,49999,primes,113,overflow,0,12,nan,nan
+B,49999,primes,127,escape Re < -ESC,0,62,-945.3961508816296,903.2439446131328
+B,49999,primes,131,phase unresolved,0,11,1.5366461386197813e+175,-3.543355325433282e+175
+B,49999,primes,137,fixed point,1,65,0.0,0.0
+B,49999,primes,139,fixed point,1,65,-1.2425792154795829e-26,-4.891535600972404e-26
+B,49999,primes,149,escape Re < -ESC,0,11,-28963129665275.37,-9309566365160.64
+B,49999,primes,151,escape Re < -ESC,0,11,-109249.0230323232,28201.70831293244
+B,49999,primes,157,fixed point,1,65,0.0,0.0
+B,49999,primes,163,phase unresolved,0,12,6.408573754048132e+32,2.538192847894502e+33
+B,49999,primes,167,escape Re < -ESC,0,12,-821.0265649712929,826.1389898323071
+B,49999,primes,173,overflow,0,13,nan,nan
+B,49999,primes,179,fixed point,1,65,0.0,0.0
+B,49999,primes,181,escape Re < -ESC,0,65,-8.292285062032392e+68,4.371136140276247e+69
+B,49999,primes,191,escape Re < -ESC,0,14,-7.044101229797677e+279,2.583026422157002e+279
+B,49999,primes,193,escape Re < -ESC,0,14,-52173.93760610581,82896.11312239907
+B,49999,primes,197,escape Re < -ESC,0,17,-3.336225463133211e+35,-1.5599983814223512e+34
+B,49999,primes,199,fixed point,1,65,0.0,0.0
+B,49999,primes,211,overflow,0,17,nan,nan
+B,49999,primes,223,fixed point,1,65,0.0,0.0
+B,49999,primes,227,escape Re < -ESC,0,24,-170067190.37310407,3835616839.7775736
+B,49999,primes,229,escape Re < -ESC,0,16,-5693559.998837907,3865057.7628144557
+B,49999,primes,233,escape Re < -ESC,0,16,-409.4389148375826,-2677.10505093637
+B,49999,primes,239,fixed point,1,65,-1.539173069710065e-41,-1.9892964121494652e-40
+B,49999,primes,241,escape Re < -ESC,0,21,-3.1885972013211168e+159,-1.7633365327136197e+159
+B,49999,primes,251,escape Re < -ESC,0,42,-111.50616798814082,-78.19319566736328
+B,49999,primes,257,escape Re < -ESC,0,18,-4.5271855305079074e+36,7.386052540112156e+36
+B,49999,primes,263,fixed point,1,65,0.0,0.0
+B,49999,primes,269,escape Re < -ESC,0,19,-2.8238756298747843e+79,1.3637626083318321e+79
+B,49999,primes,271,escape Re < -ESC,0,19,-1.0474556893484424e+116,-2.931917340089492e+116
+B,49999,primes,277,escape Re < -ESC,0,19,-780.8885972640504,822.4447371542849
+B,49999,primes,281,escape Re < -ESC,0,66,-4.6333405131639396e+178,-5.534123750918375e+178
+B,49999,primes,283,overflow,0,20,nan,nan
+B,49999,primes,293,escape Re < -ESC,0,52,-8.19711526770442e+122,2.2910223058694693e+123
+B,49999,primes,307,escape Re < -ESC,0,23,-241.85420359067945,-378.8610845532628
+B,49999,primes,311,fixed point,1,65,0.0,0.0
+B,49999,primes,313,escape Re < -ESC,0,21,-839.0744945804038,139.24139191951957
+B,49999,integers,-2,phase unresolved,0,1,75169289709526.38,-94038296033032.75
+B,49999,integers,-1,fixed point,1,65,0.0,0.0
+B,49999,integers,-0.5,fixed point,1,65,0.0,0.0
+B,49999,integers,0,fixed point,1,65,0.0,0.0
+B,49999,integers,0.25,escape Re < -ESC,0,1,-1043.6664047241418,-2523.7433979386587
+B,49999,integers,0.5,phase unresolved,0,15,12640896060557.176,-48773806714153.47
+B,49999,integers,1,escape Re < -ESC,0,2,-358454.3940798383,234263.69575958102
+B,49999,integers,2,escape Re < -ESC,0,2,-904968147.4779904,-1165244235.6244001
+B,49999,integers,3,fixed point,1,65,0.0,0.0
+B,49999,integers,4,escape Re < -ESC,0,2,-8055788434.6905575,-4937307237.3840065
+B,49999,integers,5,phase unresolved,0,5,2.2644995459533203e+218,-9.428721195777711e+218
+B,49999,integers,7,fixed point,1,65,0.0,0.0
+B,49999,integers,11,escape Re < -ESC,0,2,-1320.4414998867799,-119.33194714648056
+B,49999,integers,13,escape Re < -ESC,0,2,-171.22153042679975,-280.59157366147946
+B,49999,integers,17,fixed point,1,65,0.0,0.0
+B,49999,integers,19,fixed point,1,65,0.0,0.0
+B,49999,integers,23,fixed point,1,65,0.0,0.0
+B,49999,integers,29,fixed point,1,65,0.0,0.0
+B,49999,integers,31,escape Re < -ESC,0,29,-243.6807131693697,-808.7633057091513
+B,49999,integers,37,phase unresolved,0,4,116547180857836.38,-732500181602404.4
+B,49999,integers,41,fixed point,1,65,0.0,0.0
+B,49999,integers,43,fixed point,1,65,0.0,0.0
+B,49999,integers,47,escape Re < -ESC,0,13,-5217878064174.672,2949205405592.823
+B,49999,integers,53,escape Re < -ESC,0,5,-1.821538744864429e+17,-3.727093619387828e+16
+B,49999,integers,59,fixed point,1,65,0.0,0.0
+B,49999,integers,61,fixed point,1,65,0.0,0.0
+B,49999,integers,67,escape Re < -ESC,0,6,-3.637658035670307e+50,6.957895925996014e+50
+B,49999,integers,71,overflow,0,7,nan,nan
+B,49999,integers,73,fixed point,1,65,0.0,0.0
+B,49999,integers,79,escape Re < -ESC,0,6,-161.76864423100463,47.06509233292286
+B,49999,integers,83,fixed point,1,65,0.0,0.0
+B,49999,integers,89,fixed point,1,65,0.0,0.0
+B,49999,integers,97,escape Re < -ESC,0,18,-754.4328483841964,157.40782262580788
+B,49999,integers,101,escape Re < -ESC,0,10,-3.564314868633834e+126,5.093869246592789e+126
+B,49999,integers,103,escape Re < -ESC,0,8,-266.08849591463303,4078.908224179064
+B,49999,integers,107,escape Re < -ESC,0,8,-3083.877142979481,189.02109997938246
+B,49999,integers,109,escape Re < -ESC,0,8,-326.4543440748388,-455.9519696191065
+B,49999,integers,113,phase unresolved,0,12,3.38431665989521e+253,-1.3260496154737538e+253
+B,49999,integers,127,fixed point,1,65,0.0,0.0
+B,49999,integers,131,escape Re < -ESC,0,10,-139.54686104293822,-60.4127238385252
+B,49999,integers,137,fixed point,1,65,0.0,0.0
+B,49999,integers,139,fixed point,1,65,4.578829494986323e-15,1.3016482540550135e-15
+B,49999,integers,149,escape Re < -ESC,0,11,-402563258527.94904,510479684045.8577
+B,49999,integers,151,escape Re < -ESC,0,11,-29253.683292364534,75070.01449852512
+B,49999,integers,157,escape Re < -ESC,0,27,-9529.691153088725,425.4572745103978
+B,49999,integers,163,escape Re < -ESC,0,12,-4.888109285821922e+27,9.482374762457914e+27
+B,49999,integers,167,escape Re < -ESC,0,12,-282.9465266379591,1969.9135667116368
+B,49999,integers,173,escape Re < -ESC,0,13,-2.169165894166933e+302,9.153342982994482e+301
+B,49999,integers,179,escape Re < -ESC,0,13,-9463463.401558848,17012296.560887143
+B,49999,integers,181,escape Re < -ESC,0,15,-829.3740369864987,-224.9576704639867
+B,49999,integers,191,escape Re < -ESC,0,14,-9.2569789457358e+227,-4.84198885189992e+226
+B,49999,integers,193,escape Re < -ESC,0,14,-65912.5025680802,82326.65180992949
+B,49999,integers,197,escape Re < -ESC,0,20,-243772.11478878997,136920.91892478318
+B,49999,integers,199,fixed point,1,65,0.0,0.0
+B,49999,integers,211,escape Re < -ESC,0,16,-298.7789980920876,91.29459660124492
+B,49999,integers,223,escape Re < -ESC,0,19,-6130.365780729065,1506.5745692076243
+B,49999,integers,227,escape Re < -ESC,0,38,-629.1914862104283,478.6430242235247
+B,49999,integers,229,escape Re < -ESC,0,16,-1993021.9565858454,-1323663.9157507198
+B,49999,integers,233,escape Re < -ESC,0,16,-597.7401440388312,-2495.7192928363215
+B,49999,integers,239,escape Re < -ESC,0,48,-2448.338093992625,-3522.5783797083036
+B,49999,integers,241,overflow,0,24,nan,nan
+B,49999,integers,251,escape Re < -ESC,0,44,-1.213189959302883e+115,-3.6202245353674384e+115
+B,49999,integers,257,phase unresolved,0,18,5.417991739376519e+30,-5.585675247505385e+30
+B,49999,integers,263,fixed point,1,65,0.0,0.0
+B,49999,integers,269,phase unresolved,0,19,6.980108014714138e+66,-9.73971952405193e+66
+B,49999,integers,271,phase unresolved,0,19,1.2755472178075278e+95,-2.465847737648746e+95
+B,49999,integers,277,escape Re < -ESC,0,19,-245.32317820240823,1931.816441648381
+B,49999,integers,281,cycle (period >= 2),4,66,0.0,0.0
+B,49999,integers,283,overflow,0,20,nan,nan
+B,49999,integers,293,fixed point,1,65,-7.96786973184075e-73,-8.80287173622946e-72
+B,49999,integers,307,fixed point,1,65,0.0,0.0
+B,49999,integers,311,escape Re < -ESC,0,21,-111.79776874107661,3740.8936143758833
+B,49999,integers,313,escape Re < -ESC,0,21,-811.5927302752164,130.67506202018168
+B,49999,random,-2,phase unresolved,0,1,1.709781644989651e+16,-6036376948169152.0
+B,49999,random,-1,escape Re < -ESC,0,1,-28147837.13189602,-28141685421.029327
+B,49999,random,-0.5,escape Re < -ESC,0,1,-15105218.454707056,-28152439.092834506
+B,49999,random,0,fixed point,1,65,0.0,0.0
+B,49999,random,0.25,escape Re < -ESC,0,1,-462.55447651385055,1377.0380293013275
+B,49999,random,0.5,escape Re < -ESC,0,2,-6.0896809969239585e+150,3.7529506037934136e+152
+B,49999,random,1,phase unresolved,0,11,6.458250775982893e+24,-5.400168281603841e+24
+B,49999,random,2,fixed point,1,65,0.0,0.0
+B,49999,random,3,escape Re < -ESC,0,2,-694.5627945990698,1252.214721073538
+B,49999,random,4,phase unresolved,0,36,84046575192211.06,-86396254467269.6
+B,49999,random,5,escape Re < -ESC,0,6,-9.210660637798982e+133,-1.7676878419312238e+134
+B,49999,random,7,fixed point,1,65,0.0,0.0
+B,49999,random,11,escape Re < -ESC,0,7,-6.505012282619298e+210,-1.114393951233702e+210
+B,49999,random,13,escape Re < -ESC,0,4,-80497.6778887092,-179237.98092920784
+B,49999,random,17,escape Re < -ESC,0,5,-4.3046317511927194e+23,-3.217779036952175e+23
+B,49999,random,19,fixed point,1,65,0.0,0.0
+B,49999,random,23,escape Re < -ESC,0,6,-93231.61228674509,-155530.9506031533
+B,49999,random,29,fixed point,1,65,0.0,0.0
+B,49999,random,31,escape Re < -ESC,0,7,-202.31205003407354,34.023802658359294
+B,49999,random,37,fixed point,1,65,-1.2624995073291665e-41,-8.691410064753456e-42
+B,49999,random,41,escape Re < -ESC,0,9,-290.7868708778214,-585.5413304181785
+B,49999,random,43,phase unresolved,0,13,2.3562334143303887e+231,-3.348106608250038e+231
+B,49999,random,47,escape Re < -ESC,0,35,-110.51800754574809,-52.3405692985888
+B,49999,random,53,phase unresolved,0,12,6.275353981206935e+29,3.228321422269561e+29
+B,49999,random,59,phase unresolved,0,13,4.229304586441797e+34,4.434025098787353e+33
+B,49999,random,61,fixed point,1,65,0.0,0.0
+B,49999,random,67,escape Re < -ESC,0,14,-326.2317224634762,1102.124656634805
+B,49999,random,71,escape Re < -ESC,0,15,-1207.2936353484,-4864.859680198058
+B,49999,random,73,escape Re < -ESC,0,15,-132.40617000283123,-173.96626687188248
+B,49999,random,79,overflow,0,26,nan,nan
+B,49999,random,83,fixed point,1,65,2.4691528473060667e-37,-2.250209639910387e-37
+B,49999,random,89,overflow,0,35,-inf,-inf
+B,49999,random,97,escape Re < -ESC,0,20,-474.27077787253546,490.760176474235
+B,49999,random,101,escape Re < -ESC,0,21,-37839.981404667706,-14977.541142213053
+B,49999,random,103,fixed point,1,65,0.0,0.0
+B,49999,random,107,escape Re < -ESC,0,23,-6700479295.274595,3076343716.7992826
+B,49999,random,109,escape Re < -ESC,0,22,-916.3643195320913,26.736467873174455
+B,49999,random,113,fixed point,1,65,0.0,0.0
+B,49999,random,127,escape Re < -ESC,0,26,-1.8318318125634637e+36,8.801434247250915e+34
+B,49999,random,131,phase unresolved,0,27,2.47808616378531e+127,-6.511442589677709e+127
+B,49999,random,137,phase unresolved,0,28,5.904484332178323e+74,-4.209109903033376e+74
+B,49999,random,139,fixed point,1,65,0.0,0.0
+B,49999,random,149,fixed point,1,65,0.0,0.0
+B,49999,random,151,escape Re < -ESC,0,30,-226.28908197429666,-462.40603993433405
+B,49999,random,157,escape Re < -ESC,0,50,-3477.9902685900097,112.2939960116408
+B,49999,random,163,phase unresolved,0,33,6.053677437009877e+24,-4.998559969621556e+24
+B,49999,random,167,fixed point,1,65,-1.680529405572977e-277,2.321859938732404e-277
+B,49999,random,173,escape Re < -ESC,0,35,-1.2438922859324094e+271,-2.107413104179659e+271
+B,49999,random,179,escape Re < -ESC,0,37,-4426.839088974147,-4477.75638514564
+B,49999,random,181,fixed point,1,65,0.0,0.0
+B,49999,random,191,fixed point,1,65,0.0,0.0
+B,49999,random,193,phase unresolved,0,67,1.1339994376836221e+39,-3.4225071745384155e+39
+B,49999,random,197,fixed point,1,65,0.0,0.0
+B,49999,random,199,phase unresolved,0,48,8.677686315939054e+178,1.679781681816496e+179
+B,49999,random,211,fixed point,1,65,0.0,0.0
+B,49999,random,223,escape Re < -ESC,0,44,-380.7604950412402,8440.58152934426
+B,49999,random,227,fixed point,1,65,0.0,0.0
+B,49999,random,229,escape Re < -ESC,0,45,-208.66705665311696,-854.0274319042203
+B,49999,random,233,escape Re < -ESC,0,46,-36786.35088720047,-98216.14685043995
+B,49999,random,239,fixed point,1,65,0.0,0.0
+B,49999,random,241,phase unresolved,0,48,2.4648070106075436e+60,-4.172664689383772e+60
+B,49999,random,251,overflow,0,50,nan,nan
+B,49999,random,257,escape Re < -ESC,0,52,-196.55064019385995,41.95162305594797
+B,49999,random,263,escape Re < -ESC,0,53,-1470.7087015677341,65.09134780317379
+B,49999,random,269,fixed point,1,65,0.0,0.0
+B,49999,random,271,fixed point,1,65,1.6507973624672346e-188,1.1913785153455396e-189
+B,49999,random,277,overflow,0,70,nan,nan
+B,49999,random,281,fixed point,1,65,0.0,0.0
+B,49999,random,283,phase unresolved,0,56,3.9197017252444733e+99,3.4715843150433175e+99
+B,49999,random,293,phase unresolved,0,58,4.953463378059395e+141,1.2462860199511969e+142
+B,49999,random,307,phase unresolved,0,61,3.7950683817010285e+31,2.1235431255237444e+31
+B,49999,random,311,fixed point,1,65,0.0,0.0
+B,49999,random,313,fixed point,1,65,6.260040631769446e-183,8.842582154640277e-183

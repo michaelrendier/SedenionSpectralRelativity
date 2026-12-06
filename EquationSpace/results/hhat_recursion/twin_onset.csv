@@ -1,0 +1,6 @@
+set,smallest,period2_onset_N,onset_member,control_median,control_p2.5,control_p97.5,share_control_le_observed,control_no_onset,draws
+all primes,2,27,103,36.0,29.0,43.0,0.0,0,300
+twin members (gap 2),3,11,43,12.0,11.0,13.0,0.25,0,300
+gap 4 members,3,11,47,12.0,11.0,13.0,0.34,0,300
+gap 6 members,5,9,31,9.0,9.0,9.0,1.0,0,300
+lone primes (no twin),2,24,277,25.0,24.0,27.0,0.19666666666666666,0,300

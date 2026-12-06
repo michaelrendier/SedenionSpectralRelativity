@@ -1,0 +1,10 @@
+Failures found in the first run (2026-12-04). Files are kept unchanged.
+
+1. grid_*B*, grid_summary.csv, map B "fixed point": every one is z = 0 by float underflow (audit_B_fixed.csv: 100% at |z| < 1e-6).
+   0 is repelling in map B (multiplier N). These seeds are NOT fixed points.
+2. grid_summary.csv "periods(count)", map B: slow alternating approach to an attractor is read as TWICE its period.
+   Checked: real seed, N=20 primes: orbit settles on one value 1.34771 but is classed period 2;  N=65: period 2 classed 4.
+   Use cascade_B_real.csv (6000 steps) for periods.  Map A's 2-cycle is strongly attracting and is not affected on the real line.
+3. cascade_B_real.csv "0" = no period <= 128 within tolerance. It is not a proof of chaos.
+4. "escape" fraction depends on the ASSIGNED threshold (escape_threshold.csv).
+5. "phase unresolved" and "overflow" seeds are undecided, not escaped.

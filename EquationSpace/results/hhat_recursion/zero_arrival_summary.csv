@@ -1,0 +1,4 @@
+f,primes_tested,primes_arrived,first_prime_not_arrived,composites_arrived,inverted_pairs_share,first_20_in_arrival_order,period2_onset_arrival_order,period2_onset_ordinal
+0.4,430,430,,16,0.07141540629912722,2 3 5 7 17 13 29 31 11 19 23 43 41 37 47 59 53 139 101 67,28,27
+0.5,430,430,,7,0.04751992193852659,2 3 5 7 11 13 19 23 17 31 37 29 43 47 41 53 67 61 59 83,27,27
+0.6,430,430,,0,0.05317937876077411,2 3 5 7 11 13 17 19 23 31 37 29 47 53 41 43 67 59 79 61,27,27
