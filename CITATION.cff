@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SedenionSpectralRelativity"
+license: GPL-3.0-only
+repository-code: "https://github.com/michaelrendier/SedenionSpectralRelativity"
+authors:
+  - family-names: Allison
+    given-names: Cody Michael
+    alias: Michael Rendier
+    email: the.wandering.god@gmail.com
+    orcid: "https://orcid.org/0009-0007-7239-6760"
+abstract: >-
+  Every algebraic layer carries information. Always. Two spectrographs read it: `layer_spectrograph.py` shows what is present at each **CD layer** (ℝ/ℂ/ℍ/𝕆/𝕊); `emerger_spectrum.py` shows what emerges from each **bracketing** of the sedenion, in firing order.
